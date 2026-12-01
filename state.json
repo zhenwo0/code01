@@ -1,6 +1,7 @@
 {
   "sent": [
     "2dust/v2rayN",
+    "3b1b/manim",
     "521xueweihan/HelloGitHub",
     "996icu/996.ICU",
     "AUTOMATIC1111/stable-diffusion-webui",
@@ -24,6 +25,7 @@
     "Shubhamsaboo/awesome-llm-apps",
     "Significant-Gravitas/AutoGPT",
     "Snailclimb/JavaGuide",
+    "Stirling-Tools/Stirling-PDF",
     "TauricResearch/TradingAgents",
     "TheAlgorithms/Python",
     "VoltAgent/awesome-design-md",
@@ -55,6 +57,7 @@
     "fastapi/fastapi",
     "fatedier/frp",
     "firecrawl/firecrawl",
+    "florinpop17/app-ideas",
     "flutter/flutter",
     "freeCodeCamp/freeCodeCamp",
     "garrytan/gstack",
@@ -88,6 +91,7 @@
     "mattpocock/skills",
     "microsoft/PowerToys",
     "microsoft/TypeScript",
+    "microsoft/Web-Dev-For-Beginners",
     "microsoft/generative-ai-for-beginners",
     "microsoft/markitdown",
     "microsoft/playwright",
@@ -105,6 +109,8 @@
     "nexu-io/open-design",
     "nilbuild/developer-roadmap",
     "nodejs/node",
+    "nvbn/thefuck",
+    "nvm-sh/nvm",
     "obra/superpowers",
     "ohmyzsh/ohmyzsh",
     "ollama/ollama",
@@ -113,11 +119,13 @@
     "openai/whisper",
     "openclaw/openclaw",
     "ossu/computer-science",
+    "oven-sh/bun",
     "paperclipai/paperclip",
     "papers-we-love/papers-we-love",
     "pbakaus/impeccable",
     "practical-tutorials/project-based-learning",
     "public-apis/public-apis",
+    "punkpeye/awesome-mcp-servers",
     "pytorch/pytorch",
     "rasbt/LLMs-from-scratch",
     "react/create-react-app",
@@ -145,11 +153,13 @@
     "ultraworkers/claw-code",
     "vercel/next.js",
     "vinta/awesome-python",
+    "vllm-project/vllm",
     "vuejs/vue",
     "x1xhlol/system-prompts-and-models-of-ai-tools",
     "yangshun/tech-interview-handbook",
     "yt-dlp/yt-dlp",
-    "ytdl-org/youtube-dl"
+    "ytdl-org/youtube-dl",
+    "zed-industries/zed"
   ],
-  "updated": "2026-11-30T09:20:59"
+  "updated": "2026-12-01T16:56:43"
 }
