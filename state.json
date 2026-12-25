@@ -1,5 +1,6 @@
 {
   "sent": [
+    "1c7/chinese-independent-developer",
     "2dust/v2rayN",
     "2dust/v2rayNG",
     "3b1b/manim",
@@ -45,6 +46,7 @@
     "KnowifyLab/Understand-Anything",
     "LadybirdBrowser/ladybird",
     "Leonxlnx/taste-skill",
+    "Lordog/dive-into-llms",
     "Mintplex-Labs/anything-llm",
     "MisterBooo/LeetCodeAnimation",
     "MunGell/awesome-for-beginners",
@@ -175,6 +177,7 @@
     "google-gemini/gemini-cli",
     "gorhill/uBlock",
     "grafana/grafana",
+    "gsd-build/get-shit-done",
     "hacksider/Deep-Live-Cam",
     "hakimel/reveal.js",
     "harry0703/MoneyPrinterTurbo",
@@ -191,6 +194,7 @@
     "infiniflow/ragflow",
     "iptv-org/iptv",
     "jackfrued/Python-100-Days",
+    "jamiepine/voicebox",
     "jaywcjlove/awesome-mac",
     "jesseduffield/lazygit",
     "jgraph/drawio-desktop",
@@ -284,6 +288,8 @@
     "paperclipai/paperclip",
     "papers-we-love/papers-we-love",
     "pbakaus/impeccable",
+    "penpot/penpot",
+    "pi-hole/pi-hole",
     "pingdotgg/t3code",
     "practical-tutorials/project-based-learning",
     "prakhar1989/awesome-courses",
@@ -301,6 +307,7 @@
     "realworld-apps/realworld",
     "redis/redis",
     "remotion-dev/remotion",
+    "resume/resume.github.com",
     "ripienaar/free-for-dev",
     "rohitg00/ai-engineering-from-scratch",
     "rtk-ai/rtk",
@@ -322,6 +329,7 @@
     "sherlock-project/sherlock",
     "sindresorhus/awesome",
     "sindresorhus/awesome-nodejs",
+    "socketio/socket.io",
     "spring-projects/spring-boot",
     "stablyai/orca",
     "storybookjs/storybook",
@@ -353,6 +361,7 @@
     "tw93/Mole",
     "tw93/Pake",
     "twbs/bootstrap",
+    "twentyhq/twenty",
     "twitter/the-algorithm",
     "typicode/json-server",
     "ultralytics/ultralytics",
@@ -377,9 +386,10 @@
     "x1xhlol/system-prompts-and-models-of-ai-tools",
     "xtekky/gpt4free",
     "yangshun/tech-interview-handbook",
+    "youngyangyang04/leetcode-master",
     "yt-dlp/yt-dlp",
     "ytdl-org/youtube-dl",
     "zed-industries/zed"
   ],
-  "updated": "2026-12-24T06:58:02"
+  "updated": "2026-12-25T07:18:15"
 }
